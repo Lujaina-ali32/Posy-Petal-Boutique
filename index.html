@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Posy Petal Boutique</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-purple-50 text-purple-700 font-['Quicksand'] scroll-smooth">
+
+  <!--Announcement-->
+  <div class="bg-purple-300 text-purple-900 text-center text-xs sm:text-sm py-2 font-semibold tracking-widest select-none">
+    Celebrate Spring with 20% off all bouquets — Limited Time Only!
+  </div>
+
+  <!--Header-->
+  <header class="max-w-7xl mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-4 sm:gap-0">
+    <div class="flex items-center flex-wrap sm:flex-nowrap gap-2 sm:gap-4 w-full sm:w-auto">
+      <button id="searchBtn" aria-label="Search" class="text-purple-600 hover:text-purple-900 focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+      </button>
+      <input type="text" id="searchInput" placeholder="Search products..."
+        class="hidden sm:inline-block border-2 border-purple-600 rounded-full px-3 py-1 w-40 sm:w-52 focus:outline-none focus:ring-2 focus:ring-purple-600 transition" />
+      <h1 class="text-2xl sm:text-3xl font-cursive text-purple-700 select-none ml-2 sm:ml-4">Posy Petal</h1>
+      <span
+        class="text-sm font-semibold text-purple-500 uppercase tracking-widest border-l-2 border-purple-400 pl-2 select-none">Boutique</span>
+    </div>
+
+    <nav class="hidden md:flex space-x-4 md:space-x-6 text-purple-700 font-semibold text-sm uppercase tracking-wide select-none">
+      <a href="#home" class="hover:text-purple-900">Home</a>
+      <a href="#new" class="hover:text-purple-900">New Arrivals</a>
+      <a href="#review" class="hover:text-purple-900">Reviews</a>
+      <a href="#about" class="hover:text-purple-900">About</a>
+      <a href="#blog" class="hover:text-purple-900">Blog</a>
+      <a href="#contact" class="hover:text-purple-900">Contact</a>
+    </nav>
+
+    <div class="flex space-x-4 sm:space-x-6 text-purple-600 mt-2 sm:mt-0">
+      <button id="cartBtn" class="relative hover:text-purple-900 focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+          <circle cx="9" cy="21" r="1" />
+          <circle cx="20" cy="21" r="1" />
+          <path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6" />
+        </svg>
+        <span id="cartCount"
+          class="absolute -top-2 -right-2 bg-purple-700 text-white text-xs font-semibold rounded-full px-2 py-0.5 select-none">0</span>
+      </button>
+      <button class="hover:text-purple-900 focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+          <circle cx="12" cy="7" r="4" />
+          <path d="M5.5 21a8.38 8.38 0 0113 0" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+ <!-- Scroll Button -->
+  <button id="scrollTopBtn"
+    class="fixed bottom-6 right-6 p-4 bg-purple-700 text-white rounded-full shadow-lg hidden hover:bg-purple-900 transition-transform transform hover:scale-110 focus:outline-none"
+    aria-label="Scroll to top">&uarr;</button>
+
+  <!--Hero-->
+  <section id="home"
+    class="max-w-7xl mx-auto px-6 py-12 sm:py-16 flex flex-col md:flex-row items-center justify-between gap-8 md:gap-10 bg-purple-100 rounded-3xl shadow-lg">
+    <div class="flex-1 space-y-4 md:space-y-6 text-center md:text-left">
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-semibold text-purple-700 leading-snug md:leading-tight">
+        Discover Our Latest <span class="text-purple-900">Spring Collection</span>
+      </h2>
+      <p class="text-purple-600 tracking-wide font-semibold max-w-lg text-sm sm:text-base md:text-lg mx-auto md:mx-0">
+        Explore beautiful floral arrangements and gifts designed to brighten every occasion.
+      </p>
+      <a href="#new">
+        <button
+          class="bg-purple-700 text-white px-6 sm:px-8 py-2 sm:py-3 rounded-full font-semibold hover:bg-purple-900 shadow-md transition">
+          Shop Now
+        </button>
+      </a>
+    </div>
+    <div class="flex-1 w-full max-w-xs sm:max-w-sm md:max-w-md mx-auto">
+      <div
+        class="w-56 h-56 sm:w-64 sm:h-64 md:w-80 md:h-80 rounded-full bg-purple-300 flex items-center justify-center shadow-xl overflow-hidden mx-auto hover:scale-105 transform transition duration-500">
+        <img src="./images/Reblog by @lunaenelcielo · 1 image.jpg" alt="Hand with scrunchie"
+          class="object-cover rounded-full w-full h-full" />
+      </div>
+    </div>
+  </section>
+
+
+   <!--Categorie-->
+  <section
+    class="max-w-7xl mx-auto px-6 grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 text-center text-purple-700 font-semibold uppercase tracking-widest mb-16 select-none">
+    <a href="#" class="bg-purple-200 rounded-xl py-6 sm:py-10 hover:bg-purple-300 transition shadow-md hover:scale-105 transform">
+      New Arrivals
+    </a>
+    <a href="#" class="bg-purple-200 rounded-xl py-6 sm:py-10 hover:bg-purple-300 transition shadow-md hover:scale-105 transform">
+      Most Loved
+    </a>
+    <a href="#" class="bg-purple-300 rounded-xl py-6 sm:py-10 hover:bg-purple-400 transition shadow-md hover:scale-105 transform">
+      What’s On Sale
+    </a>
+    <a href="#" class="bg-purple-300 rounded-xl py-6 sm:py-10 hover:bg-purple-400 transition shadow-md hover:scale-105 transform">
+      Gift Ideas
+    </a>
+  </section>
+
+
+  <!--Products-->
+  <section id="new" class="max-w-7xl mx-auto px-6 mb-20">
+    <h3 class="text-center text-purple-700 text-2xl sm:text-3xl md:text-4xl font-semibold mb-10 sm:mb-12 tracking-wide font-cursive select-none">
+      See What's New
+    </h3>
+    <div id="productGrid" class="grid gap-6">
+
+    </div>
+    <div class="text-center mt-8 sm:mt-10">
+      <button id="viewAllBtn"
+        class="bg-purple-600 text-white px-6 sm:px-10 py-2 sm:py-3 rounded-full font-semibold hover:bg-purple-800 shadow-lg transition transform hover:scale-105 focus:outline-none">
+        View All
+      </button>
+    </div>
+  </section>
+
+
+<!--About-->
+<section id="about"
+  class="max-w-7xl mx-auto px-6 py-16 sm:py-20 flex flex-col md:flex-row items-center gap-8 md:gap-16 bg-white rounded-3xl shadow-lg select-none">
+  <div class="flex-1 w-full">
+    <img src="./images/Reblog by @lunaenelcielo · 1 image.jpg"
+      alt="Person holding flowers" class="rounded-3xl shadow-lg mx-auto md:mx-0 w-full h-auto" />
+  </div>
+  <div class="flex-1 text-purple-700 space-y-4 md:space-y-6 px-4 md:px-0 text-center md:text-left">
+    <h3 class="text-2xl sm:text-3xl md:text-4xl font-semibold font-cursive">About Posy Petal Boutique</h3>
+    <p class="text-purple-600 text-sm sm:text-base md:text-lg leading-relaxed">At Posy Petal Boutique, we craft beautiful floral arrangements and gifts that make every moment special.</p>
+    <p class="text-purple-600 text-sm sm:text-base md:text-lg leading-relaxed">Our passion for quality and creativity shines through each product, made with love and attention to detail.</p>
+    <button
+      class="bg-purple-700 text-white px-6 sm:px-8 py-2 sm:py-3 rounded-full font-semibold hover:bg-purple-900 shadow-md transition">
+      Read More
+    </button>
+  </div>
+</section>
+
+<!--Reviews-->
+<section id="review" class="max-w-7xl mx-auto px-6 py-16 sm:py-20 bg-purple-50 rounded-3xl mb-16 select-none">
+  <h3 class="text-center text-purple-700 text-2xl sm:text-3xl md:text-4xl font-cursive font-semibold mb-10 sm:mb-12">
+    What Our Customers Say
+  </h3>
+  <div class="grid gap-6 ">
+    <div
+      class="bg-white p-4 sm:p-6 rounded-2xl shadow-xl hover:scale-105 transform transition duration-500 ease-in-out text-purple-700">
+      <p class="text-purple-600 mb-3 sm:mb-4 text-sm sm:text-base">"Absolutely loved my bouquet! The flowers were fresh and beautifully arranged."</p>
+      <h4 class="text-purple-800 font-semibold">– Emma W.</h4>
+    </div>
+    <div
+      class="bg-white p-4 sm:p-6 rounded-2xl shadow-xl hover:scale-105 transform transition duration-500 ease-in-out text-purple-700">
+      <p class="text-purple-600 mb-3 sm:mb-4 text-sm sm:text-base">"Fast delivery and amazing customer service. Highly recommend Posy Petal."</p>
+      <h4 class="text-purple-800 font-semibold">– Liam R.</h4>
+    </div>
+    <div
+      class="bg-white p-4 sm:p-6 rounded-2xl shadow-xl hover:scale-105 transform transition duration-500 ease-in-out text-purple-700">
+      <p class="text-purple-600 mb-3 sm:mb-4 text-sm sm:text-base">"The perfect gift for my anniversary. Will definitely order again."</p>
+      <h4 class="text-purple-800 font-semibold">– Sophia L.</h4>
+    </div>
+  </div>
+</section>
+
+<!--Gallery-->
+<section class="max-w-7xl mx-auto px-6 py-16 sm:py-20 select-none">
+  <h3 class="text-center text-purple-700 text-2xl sm:text-3xl md:text-4xl font-cursive font-semibold mb-10 sm:mb-12">
+    Gallery
+  </h3>
+  <div class="grid gap-6">
+    <img src="./images/download (10).jpg"
+      alt="Gallery Image 1"
+      class="h-48 sm:h-60 md:h-72 lg:h-80 rounded-xl shadow-lg hover:scale-110 transition-transform duration-500 w-full object-cover" />
+    <img src="./images/download (11).jpg"
+      alt="Gallery Image 2"
+      class="h-48 sm:h-60 md:h-72 lg:h-80 rounded-xl shadow-lg hover:scale-110 transition-transform duration-500 w-full object-cover" />
+    <img src="./images/download (12).jpg"
+      alt="Gallery Image 3"
+      class="h-48 sm:h-60 md:h-72 lg:h-80 rounded-xl shadow-lg hover:scale-110 transition-transform duration-500 w-full object-cover" />
+    <img src="./images/𝑺𝒂𝒗𝒆 = 𝒇𝒐𝒍𝒍𝒐𝒘.jpg"
+      alt="Gallery Image 4"
+      class="h-48 sm:h-60 md:h-72 lg:h-80 rounded-xl shadow-lg hover:scale-110 transition-transform duration-500 w-full object-cover" />
+  </div>
+</section>
+
+<!--Blog-->
+<section id="blog" class="max-w-7xl mx-auto px-6 py-20 bg-purple-50 rounded-3xl mb-16 select-none">
+  <h3 class="text-center text-purple-700 text-4xl font-cursive font-semibold mb-12">From Our Blog</h3>
+  <div class="grid  gap-8">
+    <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover:scale-105 transform transition duration-500">
+      <img src="./images/download (13).jpg"
+        alt="Blog 1" class="w-full h-48 object-cover" />
+      <div class="p-6">
+        <h4 class="text-purple-800 font-semibold mb-2">Spring Bouquet Trends 2025</h4>
+        <p class="text-purple-600 mb-4">Discover the latest floral designs that are trending this spring season.</p>
+        <a href="#" class="text-purple-700 font-semibold hover:underline">Read More →</a>
+      </div>
+    </div>
+    <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover:scale-105 transform transition duration-500">
+      <img src="./images/download (14).jpg"
+        alt="Blog 2" class=" h-[200px] w-full h-48 object-cover" />
+      <div class="p-6">
+        <h4 class="text-purple-800 font-semibold mb-2">Gift Ideas for Every Occasion</h4>
+        <p class="text-purple-600 mb-4">Creative gift ideas to make every celebration memorable and special.</p>
+        <a href="#" class="text-purple-700 font-semibold hover:underline">Read More →</a>
+      </div>
+    </div>
+    <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover:scale-105 transform transition duration-500">
+      <img src="./images/10 Count Pink mix Eternal floral bouquets.jpg"
+        alt="Blog 3" class="w-full h-48 object-cover" />
+      <div class="p-6">
+        <h4 class="text-purple-800 font-semibold mb-2">DIY Flower Arrangements</h4>
+        <p class="text-purple-600 mb-4">Learn how to create stunning floral arrangements at home with our guide.</p>
+        <a href="#" class="text-purple-700 font-semibold hover:underline">Read More →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--Contact-->
+<section id="contact" class="max-w-7xl mx-auto px-6 py-20 bg-purple-100 rounded-3xl mb-16 select-none">
+  <h3 class="text-center text-purple-700 text-4xl font-cursive font-semibold mb-12">Contact Us</h3>
+  <form class="max-w-3xl mx-auto bg-white p-10 rounded-3xl shadow-xl space-y-6 hover:shadow-2xl transition-shadow duration-500"
+    action="#" method="POST">
+    <div class="grid md:grid-cols-2 gap-6">
+      <input type="text" placeholder="Your Name" required
+        class="w-full px-5 py-4 border border-purple-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-600 transition" />
+      <input type="email" placeholder="Your Email" required
+        class="w-full px-5 py-4 border border-purple-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-600 transition" />
+    </div>
+    <input type="text" placeholder="Subject" required
+      class="w-full px-5 py-4 border border-purple-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-600 transition" />
+    <textarea placeholder="Your Message" rows="5" required
+      class="w-full px-5 py-4 border border-purple-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-600 transition"></textarea>
+    <button type="submit"
+      class="bg-purple-700 text-white px-8 py-4 rounded-full font-semibold hover:bg-purple-900 transition transform hover:scale-105 shadow-md">Send
+      Message</button>
+  </form>
+</section>
+
+
+  <!--List Section -->
+  <section class="bg-purple-200 py-20">
+    <div class="max-w-2xl mx-auto text-center space-y-8 px-6">
+      <h3 class="text-purple-700 font-semibold text-4xl font-cursive select-none">Join the List</h3>
+      <p class="text-purple-600 max-w-md mx-auto">Subscribe to our emails to hear about new arrivals, special offers,
+        and sales!</p>
+      <form id="subscribeForm" class="flex max-w-md mx-auto" action="#" method="POST" novalidate>
+
+        <input type="email" name="email" id="emailInput" required
+          class="flex-grow px-5 py-4 rounded-l-full border border-purple-400 focus:outline-none focus:ring-2 focus:ring-purple-600"
+          placeholder="Enter your email" aria-label="Email address" />
+
+        <button id="subscribeBtn" type="submit"
+          class="bg-purple-700 text-white px-8 rounded-r-full font-semibold hover:bg-purple-900 focus:outline-none disabled:opacity-50"
+          disabled>Subscribe</button>
+      </form>
+      <p id="subscribeMsg" class="text-purple-800 font-semibold mt-4 min-h-[1.5rem]" aria-live="polite"></p>
+    </div>
+  </section>
+
+
+  <!--Footer-->
+  <footer class="bg-purple-900 text-purple-200 py-14 select-none">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10">
+
+      <div>
+        <h4 class="font-cursive text-3xl mb-4">Posy Petal</h4>
+        <p class="text-purple-300 max-w-sm leading-relaxed">Beautiful floral gifts and decor for every occasion. Stay
+          connected and inspired.</p>
+      </div>
+
+      <div>
+        <h5 class="uppercase font-semibold mb-4 tracking-wider">Quick Links</h5>
+        <ul class="space-y-2 text-purple-400">
+          <li><a href="#" class="hover:text-purple-200">Home</a></li>
+          <li><a href="#" class="hover:text-purple-200">Shop</a></li>
+          <li><a href="#" class="hover:text-purple-200">About</a></li>
+          <li><a href="#" class="hover:text-purple-200">Blog</a></li>
+          <li><a href="#" class="hover:text-purple-200">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 class="uppercase font-semibold mb-4 tracking-wider">Follow Us</h5>
+        <div class="flex space-x-6">
+          <a href="#" aria-label="Facebook" class="hover:text-purple-300">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 fill-current" viewBox="0 0 24 24">
+              <path
+                d="M22.675 0h-21.35C.6 0 0 .6 0 1.337v21.326C0 23.4.6 24 1.337 24H12.82v-9.294H9.692V11.41h3.128V8.797c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.464.099 2.795.143v3.24l-1.918.001c-1.504 0-1.794.715-1.794 1.763v2.312h3.587l-.467 3.296h-3.12V24h6.116C23.4 24 24 23.4 24 22.663V1.337C24 .6 23.4 0 22.675 0z" />
+            </svg>
+          </a>
+          <a href="#" aria-label="Twitter" class="hover:text-purple-300">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 fill-current" viewBox="0 0 24 24">
+              <path
+                d="M24 4.557a9.83 9.83 0 01-2.828.775 4.932 4.932 0 002.165-2.724c-.951.564-2.005.974-3.127 1.195a4.916 4.916 0 00-8.373 4.482A13.934 13.934 0 011.671 3.149 4.917 4.917 0 003.195 9.72a4.897 4.897 0 01-2.228-.616v.062a4.92 4.92 0 003.946 4.827 4.903 4.903 0 01-2.224.084 4.92 4.92 0 004.59 3.417A9.867 9.867 0 010 21.543a13.905 13.905 0 007.548 2.209c9.056 0 14.01-7.506 14.01-14.01 0-.213-.005-.425-.014-.636A10.012 10.012 0 0024 4.557z" />
+            </svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="hover:text-purple-300">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 fill-current" viewBox="0 0 24 24">
+              <path
+                d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 1.5a4.25 4.25 0 00-4.25 4.25v8.5a4.25 4.25 0 004.25 4.25h8.5a4.25 4.25 0 004.25-4.25v-8.5a4.25 4.25 0 00-4.25-4.25h-8.5zm8.25 2a1 1 0 110 2 1 1 0 010-2zm-4.25 1.25a4.5 4.5 0 110 9 4.5 4.5 0 010-9zm0 1.5a3 3 0 100 6 3 3 0 000-6z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+    <p class="text-center mt-14 text-purple-400 font-semibold select-text text-sm">&copy; 2025 Posy Petal Boutique
+      All rights reserved.</p>
+  </footer>
+
+
+<script src="app.js"></script>
+
+
+</body>
+</html>
